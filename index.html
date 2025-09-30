@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Vanilla Website</title>
+    <link rel="preload" href="styles.css" as="style" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <script src="script.js"></script>
+    <h1>Hello, world!</h1>
+    <p>This is a simple vanilla website.</p>
+
+    <button id="clickMe">Click me</button>
+    <div class="container">
+      <!-- 1000 boxes -->
+      <script>
+        console.log("Inline Script");
+        const container = document.querySelector(".container");
+        for (let i = 0; i < 10000; i++) {
+          const div = document.createElement("div");
+          div.className = ["box", "red", "green", "blue", "yellow", "orange"][i % 6];
+          container.appendChild(div);
+        }
+      </script>
+      <script src="script2.js"></script>
+    </div>
+  </body>
+</html>
